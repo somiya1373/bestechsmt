@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | BESTech SMT Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name"><span class="brand-white">BES</span><span class="brand-blue">Tech</span></span>
+        <span class="brand-tag">SMT Solutions</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="nav-btn active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Gurgaon, India &bull; PAN India Support</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>BESTech SMT Solutions</h2>
+          <p class="contact-loc">Gurgaon, India</p>
+
+          <table class="contact-table">
+            <tbody>
+              <tr>
+                <th>SMT &amp; Storage</th>
+                <td>
+                  <a href="tel:+917340717249">+91 7340717249</a>
+                  <button type="button" class="copy-btn" data-copy="+91 7340717249">Copy</button>
+                </td>
+              </tr>
+              <tr>
+                <th>Email</th>
+                <td>
+                  <a href="mailto:bestechsmt@outlook.com">bestechsmt@outlook.com</a>
+                  <button type="button" class="copy-btn" data-copy="bestechsmt@outlook.com">Copy</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h2>Send Inquiry</h2>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fName">Name *</label>
+              <input type="text" id="fName" required placeholder="Your name" />
+            </div>
+            <div class="form-field">
+              <label for="fCompany">Company</label>
+              <input type="text" id="fCompany" placeholder="Company name" />
+            </div>
+            <div class="form-field">
+              <label for="fPhone">Phone *</label>
+              <input type="tel" id="fPhone" required placeholder="+91-XXXXXXXXXX" inputmode="tel" autocomplete="tel" maxlength="20" aria-describedby="fPhoneError" />
+              <small class="field-error" id="fPhoneError" hidden></small>
+            </div>
+            <div class="form-field">
+              <label for="fEmail">Email *</label>
+              <input type="email" id="fEmail" required placeholder="you@company.com" autocomplete="email" maxlength="150" aria-describedby="fEmailError" />
+              <small class="field-error" id="fEmailError" hidden></small>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fTopic">Topic</label>
+              <select id="fTopic">
+                <option value="Refurbished SMT Equipment">Refurbished SMT Equipment</option>
+                <option value="Dr. Storage Dry Cabinets">Dr. Storage Dry Cabinets</option>
+                <option value="Stencil Cleaning Rolls (PP / Plain)">Stencil Cleaning Rolls (PP / Plain)</option>
+                <option value="Original Spare Parts (Fuji / Juki / Panasonic)">Original Spare Parts (Fuji / Juki / Panasonic)</option>
+                <option value="SMT Consumables & Specialty Glues">SMT Consumables &amp; Glues</option>
+                <option value="ESD & Production Consumables">ESD &amp; Production Consumables</option>
+                <option value="Technical Support / AMC">Technical Support / AMC</option>
+              </select>
+            </div>
+
+          </div>
+
+          <div class="form-field">
+            <label for="fMessage">Message *</label>
+            <textarea id="fMessage" rows="4" required placeholder="Your requirement..."></textarea>
+          </div>
+
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
+            <label for="fWebsite">Leave this empty</label>
+            <input type="text" id="fWebsite" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submitBtn">Send Inquiry</button>
+          <div class="form-status" id="formStatus" hidden role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span><strong>BESTech SMT Solutions</strong> &bull; Gurgaon, India</span>
+      <div class="footer-inline-links">
+        <a href="tel:+917340717249">+91 7340717249</a>
+        <a href="mailto:bestechsmt@outlook.com">bestechsmt@outlook.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | BESTech SMT Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name"><span class="brand-white">BES</span><span class="brand-blue">Tech</span></span>
+        <span class="brand-tag">SMT Solutions</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="nav-btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Products &amp; Solutions</h1>
+        <p>SMT machines, Dr. Storage dry cabinets, stencil rolls, original spares, and consumables.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Categories">
+            <button class="tab-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="tab-btn" type="button" data-filter="refurbished" role="tab" aria-selected="false">Refurbished SMT</button>
+            <button class="tab-btn" type="button" data-filter="dr-storage" role="tab" aria-selected="false">Dr. Storage</button>
+            <button class="tab-btn" type="button" data-filter="stencil-rolls" role="tab" aria-selected="false">Stencil Rolls</button>
+            <button class="tab-btn" type="button" data-filter="spares" role="tab" aria-selected="false">Original Spares</button>
+            <button class="tab-btn" type="button" data-filter="consumables" role="tab" aria-selected="false">Consumables &amp; ESD</button>
+          </div>
+          <div class="search-box">
+            <label for="productSearch" class="sr-only">Search</label>
+            <input type="search" id="productSearch" placeholder="Search..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="product-sections" id="productSections">
+          <!-- Refurbished SMT Equipment -->
+          <section class="product-block" id="refurbished" data-category="refurbished" data-keywords="refurbished smt equipment yamaha panasonic fuji koh young mycronic vi technology viscom spi aoi reflow">
+            <div class="product-block-grid">
+              <div>
+                <h2>Refurbished SMT Equipment</h2>
+                <p class="lead-sub">Reliable &bull; Cost-Effective &bull; Fully Validated</p>
+                <ul class="check-list">
+                  <li>Inspected &amp; quality-certified before delivery</li>
+                  <li>Health assessment &amp; usage history verified</li>
+                  <li>Trial production run validated</li>
+                  <li>Engineer installation, training &amp; support</li>
+                </ul>
+                <div class="mini-logo-row">
+                  <img src="assets/images/logo-yamaha.jpg" alt="Yamaha" />
+                  <img src="assets/images/logo-panasonic.jpg" alt="Panasonic" />
+                  <img src="assets/images/logo-fuji.jpg" alt="Fuji" />
+                  <img src="assets/images/logo-kohyoung.jpg" alt="Koh Young" />
+                  <img src="assets/images/logo-vitech.jpg" alt="Vi Technology Mycronic" />
+                  <img src="assets/images/logo-viscom.jpg" alt="Viscom" />
+                </div>
+                <a href="contact.html?topic=Refurbished%20SMT%20Equipment" class="btn btn-primary">Request Quote</a>
+              </div>
+              <div class="product-visual">
+                <img src="assets/images/smt-line-diagram.jpg" alt="SMT line: Printing, SPI, Placement, Reflow, AOI" />
+              </div>
+            </div>
+          </section>
+
+          <!-- Dr. Storage Dry Cabinets -->
+          <section class="product-block" id="dr-storage" data-category="dr-storage" data-keywords="dr storage dry cabinets authorized partner msl compliance pcb moisture">
+            <div class="product-block-grid reverse">
+              <div>
+                <h2>Dr. Storage Dry Cabinets</h2>
+                <p class="lead-sub">Authorized Partner &bull; Component &amp; PCB Protection</p>
+                <ul class="check-list">
+                  <li>Prevents moisture damage on components &amp; PCBs</li>
+                  <li>Maintains strict MSL compliance</li>
+                  <li>Prevents solderability issues during reflow</li>
+                </ul>
+                <div class="partner-badge-row">
+                  <img src="assets/images/dr-storage-logo.jpg" alt="Dr. Storage" class="partner-logo-img" />
+                  <span>Authorized Partner</span>
+                </div>
+                <a href="contact.html?topic=Dr.%20Storage%20Dry%20Cabinets" class="btn btn-primary">Request Quote</a>
+              </div>
+              <div class="product-visual centered-visual">
+                <img src="assets/images/dr-storage-cabinet.jpg" alt="Dr. Storage dry cabinet" class="tall-product-img" />
+              </div>
+            </div>
+          </section>
+
+          <!-- Stencil Cleaning Rolls -->
+          <section class="product-block" id="stencil-rolls" data-category="stencil-rolls" data-keywords="stencil cleaning rolls in-house pp plain fuji yamaha panasonic gkg dek mpm">
+            <div class="product-block-grid">
+              <div>
+                <h2>Stencil Cleaning Rolls</h2>
+                <p class="lead-sub">Manufactured In-House &bull; PP &amp; Plain Variants</p>
+                <div class="variant-switch" aria-label="Roll variants">
+                  <button type="button" class="var-btn active" data-roll="pp">PP Variant</button>
+                  <button type="button" class="var-btn" data-roll="plain">Plain Variant</button>
+                  <button type="button" class="var-btn" data-roll="custom">Custom Sizes</button>
+                </div>
+                <p class="variant-note" id="rollVariantNote">
+                  <strong>PP Variant:</strong> High-strength, low-lint polypropylene wiping rolls.
+                </p>
+                <ul class="check-list">
+                  <li>Compatible: Fuji, Yamaha, Panasonic, GKG, DEK, MPM</li>
+                  <li>Custom widths, lengths &amp; core diameters</li>
+                  <li>Stringent in-house quality control</li>
+                </ul>
+                <a href="contact.html?topic=Stencil%20Cleaning%20Rolls%20(PP%20%2F%20Plain)" class="btn btn-primary">Order Rolls</a>
+              </div>
+              <div class="photo-trio">
+                <img src="assets/images/stencil-roll-1.jpg" alt="Stencil cleaning roll" />
+                <img src="assets/images/stencil-roll-2.jpg" alt="Stacked stencil cleaning rolls" />
+                <img src="assets/images/stencil-roll-factory.jpg" alt="In-house stencil roll manufacturing" class="span-2" />
+              </div>
+            </div>
+          </section>
+
+          <!-- Original Spare Parts -->
+          <section class="product-block" id="spares" data-category="spares" data-keywords="original spare parts fuji juki panasonic nozzles cables feeders">
+            <div class="product-block-grid reverse">
+              <div>
+                <h2>Original Spare Parts</h2>
+                <p class="lead-sub">Fuji &bull; Juki &bull; Panasonic &bull; All SMT Line</p>
+                <ul class="check-list">
+                  <li>Nozzles, ceramic tips &amp; holders</li>
+                  <li>Feeder assemblies &amp; mechanical parts</li>
+                  <li>Cables, harnesses &amp; head components</li>
+                </ul>
+                <a href="contact.html?topic=Original%20Spare%20Parts%20(Fuji%20%2F%20Juki%20%2F%20Panasonic)" class="btn btn-primary">Check Availability</a>
+              </div>
+              <div class="spare-gallery">
+                <img src="assets/images/spare-nozzles.jpg" alt="Fuji nozzles" />
+                <img src="assets/images/spare-feeder.jpg" alt="Feeder assembly" />
+                <img src="assets/images/spare-cable.jpg" alt="SMT cable harness" />
+                <img src="assets/images/spare-tips.jpg" alt="Ceramic placement tips" />
+                <img src="assets/images/spare-head.jpg" alt="SMT head assembly" class="span-2" />
+              </div>
+            </div>
+          </section>
+
+          <!-- Consumables & ESD -->
+          <section class="product-block" id="consumables" data-category="consumables" data-keywords="consumables underfill glue protective glue module device glue structural glue thermal conductive material esd cleaning">
+            <div>
+              <h2>Consumables &amp; ESD Products</h2>
+              <p class="lead-sub">Glues, Thermal Materials, Cleaning &amp; ESD Supplies</p>
+
+              <div class="consumables-grid">
+                <div class="consumable-item">
+                  <img src="assets/images/glue-underfill.jpg" alt="Underfill Glue" />
+                  <h3>Underfill Glue</h3>
+                </div>
+                <div class="consumable-item">
+                  <img src="assets/images/glue-protective.jpg" alt="Protective Glue" />
+                  <h3>Protective Glue</h3>
+                </div>
+                <div class="consumable-item">
+                  <img src="assets/images/glue-module.jpg" alt="Module Device Glue" />
+                  <h3>Module Device Glue</h3>
+                </div>
+                <div class="consumable-item">
+                  <img src="assets/images/glue-structural.jpg" alt="Structural Glue" />
+                  <h3>Structural Glue</h3>
+                </div>
+                <div class="consumable-item">
+                  <img src="assets/images/thermal-material.jpg" alt="Thermal Conductive Material" />
+                  <h3>Thermal Conductive Material</h3>
+                </div>
+                <div class="consumable-item esd-box">
+                  <h3>ESD &amp; SMT Cleaning</h3>
+                  <p>Antistatic &amp; cleaning consumables</p>
+                  <a href="contact.html?topic=ESD%20%26%20Production%20Consumables" class="text-link">Enquire &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <p class="no-results" id="noResultsMsg" hidden>No matching products found.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span><strong>BESTech SMT Solutions</strong> &bull; Gurgaon, India</span>
+      <div class="footer-inline-links">
+        <a href="tel:+918920876328">+91-8920876328</a>
+        <a href="tel:+917340717249">+91 7340717249</a>
+        <a href="mailto:Bestechsmt@gmail.com">Bestechsmt@gmail.com</a>
+        <a href="mailto:Bestechsmt@outlook.com">Bestechsmt@outlook.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
